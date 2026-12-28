@@ -19,13 +19,17 @@ config.font = wezterm.font_with_fallback {
   'CaskaydiaCove Nerd Font Mono',
 }
 
-config.enable_tab_bar = false
+-- tab bar settings
+config.enable_tab_bar = true
+
 
 
 config.color_scheme = 'Everforest Dark (Gogh)'
 
-config.window_background_opacity = 0.98
+config.window_background_opacity = 1
 -- keep adding config options
+
+
 
 
 return config
